@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité — Bot CH$$ — CH$$</title>
+<meta name="description" content="Politique de confidentialité — Bot CH$$ du bot Discord CH$$ (salons vocaux temporaires).">
+<style>
+  :root { --violet:#7c5cff; --bg:#0b0b12; --card:#14101f; --txt:#e8e6f2; --muted:#a49fc0; --line:#2a2440; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt);
+    font:16px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif; }
+  header { position:sticky; top:0; z-index:5; backdrop-filter:blur(10px);
+    background:rgba(11,11,18,.86); border-bottom:1px solid var(--line); }
+  .bar { max-width:860px; margin:0 auto; padding:14px 20px; display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .logo { font-weight:800; font-size:20px; letter-spacing:-.02em;
+    background:linear-gradient(180deg,#fff,#7c5cff); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  nav { margin-left:auto; display:flex; gap:6px; flex-wrap:wrap; }
+  nav a { color:var(--muted); text-decoration:none; font-size:14px; padding:6px 12px; border-radius:999px; }
+  nav a:hover { color:#fff; background:rgba(124,92,255,.18); }
+  nav a.on { color:#fff; background:var(--violet); }
+  main { max-width:860px; margin:0 auto; padding:36px 20px 72px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px 30px; }
+  h1 { font-size:30px; line-height:1.25; margin:0 0 6px; }
+  h1 + p.date { color:var(--muted); font-size:14px; margin-top:0; }
+  h2 { font-size:21px; margin:34px 0 10px; padding-top:18px; border-top:1px solid var(--line); }
+  h3 { font-size:17px; margin:22px 0 8px; color:#cfc4ff; }
+  p, li { color:#d5d1e6; }
+  a { color:#9d8bff; }
+  code { background:#0b0b12; border:1px solid var(--line); border-radius:6px; padding:1px 6px; font-size:14px; }
+  .tbl { overflow-x:auto; margin:14px 0; }
+  table { border-collapse:collapse; width:100%; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top; }
+  th { background:#1b1530; color:#cfc4ff; font-weight:600; }
+  tr:nth-child(even) td { background:rgba(255,255,255,.02); }
+  footer { max-width:860px; margin:0 auto; padding:0 20px 48px; color:var(--muted); font-size:13px; text-align:center; }
+  footer a { color:#9d8bff; }
+  @media (max-width:640px){ .card{padding:20px 16px} h1{font-size:24px} nav{margin-left:0} }
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <span class="logo">CH$$</span>
+  <nav>
+    <a href="index.html" class="">Accueil</a>
+    <a href="confidentialite.html" class="on">Confidentialité</a>
+    <a href="cgu.html" class="">CGU</a>
+  </nav>
+</div></header>
+<main><div class="card">
+<h1 id="politique-de-confidentialite-bot-ch">Politique de confidentialité — Bot CH$$</h1>
+<p><strong>Dernière mise à jour :</strong> 14 décembre 2026</p>
+<h2 id="1-presentation">1. Présentation</h2>
+<p>Le bot <strong>CH$$</strong> (ci-après « le bot ») est un bot Discord proposé gratuitement, dont la fonction est de créer et gérer des <strong>salons vocaux temporaires</strong> sur des serveurs Discord.</p>
+<ul>
+<li><strong>Éditeur du bot :</strong> Chimpuna</li>
+<li><strong>Contact :</strong> Chimpuna</li>
+<li><strong>Hébergement du bot :</strong> ACLClouds (serveur dédié contenant le code du bot et ses fichiers de données)</li>
+</ul>
+<p>Le bot n'a <strong>aucune finalité commerciale</strong> : il n'est ni vendu, ni monétisé, ni utilisé à des fins publicitaires.</p>
+<h2 id="2-donnees-collectees">2. Données collectées</h2>
+<p>Le bot collecte <strong>uniquement</strong> les données strictement nécessaires à son fonctionnement.</p>
+<div class="tbl"><table><thead><tr><th>Donnée</th><th>Pourquoi</th><th>Où</th></tr></thead><tbody><tr><td><strong>Identifiant Discord du propriétaire</strong> d'un salon temporaire (ID utilisateur)</td><td>Savoir qui gère le salon (renommer, modifier l'accès, le supprimer)</td><td>Fichier <code>data/salons.json</code></td></tr><tr><td><strong>Identifiant du salon vocal temporaire</strong> + <strong>date de création</strong> + <strong>niveau de confidentialité</strong> choisi</td><td>Suivre les salons créés, les purger quand ils sont vides</td><td>Fichier <code>data/salons.json</code></td></tr><tr><td><strong>Identifiant du salon de logs</strong> configuré par un administrateur</td><td>Envoyer le journal des événements dans le bon salon</td><td>Fichier <code>data/settings.json</code></td></tr><tr><td><strong>Journal des actions</strong> (création, suppression, renommage, accès, expulsion…)</td><td>Informer les administrateurs via la commande <code>/logs</code></td><td>Envoyé dans un salon Discord, <strong>pas stocké</strong> par le bot</td></tr></tbody></table></div>
+<h3 id="ce-que-le-bot-ne-collecte-pas">Ce que le bot ne collecte <strong>pas</strong></h3>
+<ul>
+<li>❌ Aucun <strong>contenu de message</strong> : le bot ne lit pas les conversations.</li>
+<li>❌ Aucun <strong>message privé</strong> conservé : les invitations envoyées en MP ne sont ni enregistrées ni conservées.</li>
+<li>❌ Aucune <strong>adresse e-mail</strong>, aucun <strong>numéro de téléphone</strong>, aucune <strong>localisation</strong>.</li>
+<li>❌ Aucun <strong>cookie</strong>, aucun <strong>traceur</strong>, aucune statistique d'audience (analytics).</li>
+<li>❌ Aucune donnée revendue ou transmise à des tiers.</li>
+<li>❌ Aucune donnée de paiement (le bot est gratuit et ne gère aucun paiement).</li>
+</ul>
+<h2 id="3-base-legale">3. Base légale</h2>
+<p>Le traitement repose sur l'<strong>exécution du service demandé</strong> : l'utilisateur (ou un administrateur du serveur) active le bot et utilise volontairement ses fonctionnalités sur un serveur Discord où il est présent.</p>
+<h2 id="4-duree-de-conservation">4. Durée de conservation</h2>
+<div class="tbl"><table><thead><tr><th>Donnée</th><th>Durée</th></tr></thead><tbody><tr><td>Fiche d'un salon temporaire (<code>salons.json</code>)</td><td>Jusqu'à la <strong>suppression du salon</strong> (automatique dès qu'il devient vide, ou manuelle par son propriétaire)</td></tr><tr><td>Réglage du salon de logs (<code>settings.json</code>)</td><td>Jusqu'à ce qu'un administrateur le change ou <strong>retire le bot</strong> du serveur</td></tr><tr><td>Journal des actions</td><td><strong>Non conservé</strong> par le bot (affiché uniquement dans le salon Discord dédié)</td></tr></tbody></table></div>
+<p>À la <strong>retrait du bot</strong> d'un serveur, les fichiers de données le concernant sont <strong>supprimés</strong> ou purgés automatiquement au prochain démarrage.</p>
+<h2 id="5-partage-des-donnees">5. Partage des données</h2>
+<ul>
+<li><strong>Aucune donnée n'est vendue, louée ni cédée</strong> à des tiers.</li>
+<li>Les données transitent par <strong>l'API Discord</strong> : leur traitement est régi par la</li>
+</ul>
+<p>  <a href="https://discord.com/privacy" rel="noopener">politique de confidentialité de Discord</a>.</p>
+<ul>
+<li>L'hébergeur (ACLClouds) a techniquement accès aux fichiers du bot, uniquement pour assurer</li>
+</ul>
+<p>  l'hébergement.</p>
+<ul>
+<li>Les données ne sont communiquées à une autorité que si la loi l'exige.</li>
+</ul>
+<h2 id="6-vos-droits">6. Vos droits</h2>
+<p>Conformément au RGPD (règlement européen sur la protection des données), vous disposez d'un droit d'<strong>accès</strong>, de <strong>rectification</strong>, d'<strong>effacement</strong> et d'<strong>opposition</strong> sur les données vous concernant.</p>
+<p>Pour les exercer, contactez l'éditeur du bot (voir <strong>Contact</strong> en haut de page). Toute demande sera traitée dans les meilleurs délais. L'effacement immédiat peut aussi être obtenu en faisant <strong>supprimer votre salon temporaire</strong> ou en <strong>retirant le bot</strong> du serveur.</p>
+<h2 id="7-securite">7. Sécurité</h2>
+<p>Les données sont conservées sous forme de fichiers locaux sur un serveur privatisé, sans base de données exposée sur Internet. Le jeton du bot (<code>TOKEN</code>) est stocké dans un fichier <code>.env</code> <strong>jamais partagé ni inclus dans aucune archive publique</strong>.</p>
+<h2 id="8-mineurs">8. Mineurs</h2>
+<p>Le bot s'adresse à tout utilisateur respectant les <a href="https://discord.com/terms" rel="noopener">conditions d'utilisation de Discord</a> (âge minimum requis par Discord pour utiliser la plateforme).</p>
+<h2 id="9-modifications">9. Modifications</h2>
+<p>Cette politique peut être mise à jour à tout moment. La date de dernière mise à jour figure en haut du document. Toute modification substantielle sera annoncée sur le ou les serveurs où le bot est présent.</p>
+<h2 id="10-contact">10. Contact</h2>
+<ul>
+<li><strong>Discord :</strong> Chimpuna</li>
+<li><strong>E-mail :</strong> via Discord : Chimpuna</li>
+</ul>
+</div></main>
+<footer>
+  Bot Discord <strong>CH$$</strong> — salons vocaux temporaires · Hébergement du site : GitHub Pages ·
+  <a href="index.html">Mentions légales</a>
+</footer>
+</body>
+</html>
